@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050103">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="For Lisa">
+  <title>Happy Birthday, Lisa ✿</title>
+  <meta name="description" content="Something rare is blooming on December 10.">
+  <meta property="og:title" content="For Lisa ✿">
+  <meta property="og:description" content="Something rare is blooming on December 10.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B9%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.js",
+        "three/addons/": "./vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body class="is-loading">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="fallback-bg" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="flash" id="flash" aria-hidden="true"></div>
+
+  <main class="ui" id="ui">
+    <header class="topbar reveal-up">
+      <span class="brand"><span class="brand-dot"></span>for Lisa</span>
+      <span class="date-pill">Dec&nbsp;10</span>
+    </header>
+
+    <!-- Before midnight -->
+    <section class="countdown-view" id="countdownView" aria-label="Countdown to Lisa's birthday">
+      <p class="eyebrow reveal-up">Something rare is blooming</p>
+      <h1 class="cd-title reveal-up"><span class="serif grad">Lisa’s</span> birthday</h1>
+      <div class="timer reveal-up" id="timer" role="timer" aria-label="Time until December 10">
+        <div class="cell" data-unit="d"><div class="num"><span>00</span></div><span class="lbl">Days</span></div>
+        <div class="cell" data-unit="h"><div class="num"><span>00</span></div><span class="lbl">Hours</span></div>
+        <div class="cell" data-unit="m"><div class="num"><span>00</span></div><span class="lbl">Mins</span></div>
+        <div class="cell" data-unit="s"><div class="num"><span>00</span></div><span class="lbl">Secs</span></div>
+      </div>
+      <p class="cd-foot reveal-up">Opens at midnight · Thursday, December 10</p>
+    </section>
+
+    <!-- From midnight on -->
+    <section class="celebrate-view" id="celebrateView" aria-label="Birthday message" aria-roledescription="carousel" hidden>
+      <div class="progress" id="progress" role="tablist" aria-label="Slides"></div>
+      <div class="slider" id="slider">
+        <div class="track" id="track">
+
+          <article class="slide slide-hero" aria-roledescription="slide">
+            <p class="eyebrow r">December 10</p>
+            <h2 class="hero-title">
+              <span class="line r">Happy</span>
+              <span class="line r">Birthday,</span>
+              <span class="line r serif grad name">Lisa</span>
+            </h2>
+            <p class="body r">Swipe for a little something</p>
+          </article>
+
+          <article class="slide slide-note" aria-roledescription="slide">
+            <p class="eyebrow r">A note from Clyde</p>
+            <p class="note r">I wanted to get you the rarest flowers in the world. Turns out a few of them can’t even be bought…</p>
+            <p class="note r">…so I built you a bouquet instead. It’ll never wilt, and it’s all yours.</p>
+            <p class="sig r">— Clyde</p>
+          </article>
+
+          <article class="slide slide-bouquet" aria-roledescription="slide">
+            <p class="eyebrow r">What’s in it</p>
+            <h2 class="bq-title r"><span class="serif grad">The rarest bouquet</span></h2>
+            <ul class="bq-list">
+              <li class="r"><span class="dot"></span><b>Juliet roses</b><span>Fifteen years in the making</span></li>
+              <li class="r"><span class="dot"></span><b>Kadupul flowers</b><span>Only bloom at night, gone by sunrise</span></li>
+              <li class="r"><span class="dot"></span><b>Gold of Kinabalu orchids</b><span>Grow on just one mountain in Borneo</span></li>
+            </ul>
+            <p class="body r">All in one place, just for you.</p>
+          </article>
+
+          <article class="slide slide-quote" aria-roledescription="slide">
+            <span class="qmark r" aria-hidden="true">“</span>
+            <blockquote class="quote r">The earth laughs in flowers.</blockquote>
+            <p class="cite r">Ralph Waldo Emerson</p>
+            <p class="aside r">Today it’s laughing a little louder.</p>
+          </article>
+
+          <article class="slide slide-quote" aria-roledescription="slide">
+            <span class="qmark r" aria-hidden="true">“</span>
+            <blockquote class="quote r">The more you praise and celebrate your life, the more there is in life to celebrate.</blockquote>
+            <p class="cite r">Oprah Winfrey</p>
+            <p class="aside r">So let’s celebrate you. Loudly.</p>
+          </article>
+
+          <article class="slide slide-quote" aria-roledescription="slide">
+            <span class="qmark r" aria-hidden="true">“</span>
+            <blockquote class="quote r">May you live all the days of your life.</blockquote>
+            <p class="cite r">Jonathan Swift</p>
+            <p class="aside r">Every single one of them, starting with this one.</p>
+          </article>
+
+          <article class="slide slide-final" aria-roledescription="slide">
+            <p class="eyebrow r">One more thing</p>
+            <h2 class="final-title r">Here’s to your <span class="serif grad">best year yet.</span></h2>
+            <p class="body r">Hope it treats you as well as you treat everyone around you. Happy birthday, Lisa.</p>
+            <p class="sig r">— Clyde</p>
+            <button class="replay r" id="replay" type="button">Replay the bloom <span aria-hidden="true">✿</span></button>
+          </article>
+
+        </div>
+      </div>
+      <div class="hint" id="hint" aria-hidden="true">
+        <span>Swipe</span>
+        <svg viewBox="0 0 24 24" width="16" height="16"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </section>
+  </main>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-bloom"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <noscript><p class="noscript">Turn on JavaScript to see what’s blooming ✿</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
